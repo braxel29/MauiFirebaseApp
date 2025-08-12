@@ -1,0 +1,11 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiFirebaseApp.Views.LoginPage"
+             BackgroundColor="#800080"> <!-- Fondo morado -->
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Label Text="Iniciar Sesión" FontSize="24" TextColor="White" HorizontalOptions="Center"/>
+        <Entry x:Name="EmailEntry" Placeholder="Usuario" PlaceholderColor="White" TextColor="White" BackgroundColor="#9B30FF" />
+        <Entry x:Name="PasswordEntry" Placeholder="Contraseña" IsPassword="True" PlaceholderColor="White" TextColor="White" BackgroundColor="#9B30FF" />
+        <Button Text="Iniciar Sesión" Clicked="OnLoginClicked" BackgroundColor="White" TextColor="#800080" />
+    </VerticalStackLayout>
+</ContentPage>
